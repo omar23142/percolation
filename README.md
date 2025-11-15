@@ -40,10 +40,10 @@ Assuming `Percolation.java` and `algs4.jar` are in the same folder:
 
 ```bash
 # compile
-javac -cp .:algs4.jar Percolation.java
+javac-algs4 Percolation.java
 
 # run (example; adjust classpath separator on Windows to ;)
-java -cp .:algs4.jar Percolation 5 10
+java-algs4 Percolation 6 5
 Percolation's main method in this version contains a basic test client (note: the current client uses hardcoded open calls for testing rather than fully random trials).
 
 Notes & Limitations
